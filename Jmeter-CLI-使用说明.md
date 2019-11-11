@@ -12,6 +12,7 @@
 * -o output folder where to generate the report dashboard after load test. Folder must not exist or be empty
 
 1. [Jmeter Report DashBoard](http://jmeter.apache.org/usermanual/generating-dashboard.html)
+2. [JTL](https://cwiki.apache.org/confluence/display/JMETER/JtlFiles)
 
 ## The script also lets you specify the optional firewall/proxy server information:
 * -H [proxy server hostname or ip address]
